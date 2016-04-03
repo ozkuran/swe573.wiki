@@ -12,6 +12,8 @@ SWE 573 Software Development Practice Repository
 
   2.1.2. [Mockups](https://github.com/ozkuran/swe573/tree/master/docs/design/mockups.md)
 
+  2.1.3. [Database Diagrams](https://github.com/ozkuran/swe573/tree/master/docs/design/dbdiagrams.md)
+
   2.2. Project Plan
 
   2.3. Milestone Reports
