@@ -16,7 +16,7 @@ SWE 573 Software Development Practice Repository
 
 2.2. [Project Plan](https://github.com/ozkuran/swe573/wiki/Project-Plan)
 
-2.3. Milestone Reports
+2.3. [Milestone Reports](https://github.com/ozkuran/swe573/wiki/Milestone-Reports)
 
 2.3.1. Milestone 1 Report
 
@@ -40,6 +40,4 @@ SWE 573 Software Development Practice Repository
 
 2.3.11. Milestone 11 Report
 
-2.3.12. Milestone 12 Report
-
-2.3.13. Going Live Report
+2.3.12. Going Live Report
