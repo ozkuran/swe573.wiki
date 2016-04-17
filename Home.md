@@ -22,7 +22,7 @@ SWE 573 Software Development Practice Repository
 
 2.3.2. [Milestone 2 Report](https://github.com/ozkuran/swe573/wiki/Milestone-2-Report)
 
-2.3.3. Milestone 3 Report
+2.3.3. [Milestone 3 Report](https://github.com/ozkuran/swe573/wiki/Milestone-3-Report)
 
 2.3.4. Milestone 4 Report
 
