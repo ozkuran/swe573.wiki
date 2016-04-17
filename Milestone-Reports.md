@@ -1,8 +1,8 @@
 ## 2.3. Milestone Reports
 
-2.3.1. Milestone 1 Report
+2.3.1. [Milestone 1 Report](https://github.com/ozkuran/swe573/wiki/Milestone-1-Report)
 
-2.3.2. Milestone 2 Report
+2.3.2. [Milestone 2 Report](https://github.com/ozkuran/swe573/wiki/Milestone-2-Report)
 
 2.3.3. Milestone 3 Report
 
