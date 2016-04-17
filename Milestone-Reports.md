@@ -1,4 +1,4 @@
-2.3. Milestone Reports
+## 2.3. Milestone Reports
 
 2.3.1. Milestone 1 Report
 
