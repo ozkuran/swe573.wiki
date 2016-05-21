@@ -38,6 +38,10 @@ SWE 573 Software Development Practice Repository
 
 2.3.10. [Milestone 10 Report](https://github.com/ozkuran/swe573/wiki/Milestone-10-Report)
 
-2.3.11. Milestone 11 Report
+2.3.11. [Milestone 11 Report](https://github.com/ozkuran/swe573/wiki/Milestone-11-Report)
 
-2.3.12. Going Live Report
+2.3.12. [Pre Live Report](https://github.com/ozkuran/swe573/wiki/Pre-Live-Report)
+
+2.3.13. [Going Live Report](https://github.com/ozkuran/swe573/wiki/Going-Live-Report)
+
+2.3.14. [Release v0.1 Report](https://github.com/ozkuran/swe573/wiki/Release-v0.1-Report)
