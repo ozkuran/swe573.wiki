@@ -1,0 +1,1 @@
+Alpha Release of the application made on 23/05/2016 before the completion of requirements for [Milestones 11](https://github.com/ozkuran/swe573/milestones/Milestone%2011), [Pre-Live](https://github.com/ozkuran/swe573/milestones/Pre-Live), [Live](https://github.com/ozkuran/swe573/milestones/Live) and [Release v0.1](https://github.com/ozkuran/swe573/milestones/Release%20v0.1).
