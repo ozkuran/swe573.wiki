@@ -2,11 +2,11 @@
 SWE 573 Software Development Practice Repository
 
 
-1. [Web Annotation Specification and Linked Data](https://github.com/ozkuran/swe573/blob/master/WebAnnotationSpecificationAndLinkedData.MD)
+### 1. [Web Annotation Specification and Linked Data](https://github.com/ozkuran/swe573/blob/master/WebAnnotationSpecificationAndLinkedData.MD)
 
-2. [Documents](https://github.com/ozkuran/swe573/tree/master/docs)
+### 2. [Documents](https://github.com/ozkuran/swe573/tree/master/docs)
 
-2.1. [Design Documents](https://github.com/ozkuran/swe573/tree/master/docs/design)
+## 2.1. [Design Documents](https://github.com/ozkuran/swe573/tree/master/docs/design)
 
 2.1.1. [Requirement Document](https://github.com/ozkuran/swe573/tree/master/docs/design/requirement.md)
 
@@ -14,7 +14,7 @@ SWE 573 Software Development Practice Repository
 
 2.1.3. [Database Diagrams](https://github.com/ozkuran/swe573/tree/master/docs/design/dbdiagrams.md)
 
-2.2. [Project Plan](https://github.com/ozkuran/swe573/wiki/Project-Plan)
+## 2.2. [Project Plan](https://github.com/ozkuran/swe573/wiki/Project-Plan)
 
 ## 2.3. Milestone Reports
 
@@ -45,3 +45,5 @@ SWE 573 Software Development Practice Repository
 2.3.13. [Going Live Report](https://github.com/ozkuran/swe573/wiki/Going-Live-Report)
 
 2.3.14. [Release v0.1 Report](https://github.com/ozkuran/swe573/wiki/Release-v0.1-Report)
+
+### 3. Release Notes
