@@ -143,6 +143,10 @@ Alpha Release of the application made on 23/05/2016 before the completion of req
 
 **Open Issues are:**
 
+94		Comment Interface Should Be Implemented
+
+93		Comment Infrastructure Should Be Implemented
+
 92		For Image Properties Inputs Should Have Preview Of The Image development enhancement interface
 
 91		Some Turkish Characters Did Not Saved Correctly bug data development infrastructure interface
